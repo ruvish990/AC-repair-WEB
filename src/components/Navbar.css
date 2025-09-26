@@ -1,0 +1,111 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: linear-gradient(90deg, #3b82f6, #6366f1); /* Lighter, modern gradient */
+  color: #f1f5f9; /* Softer white font */
+  box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+  border-bottom-left-radius: 12px;
+  border-bottom-right-radius: 12px;
+  position: relative;
+  z-index: 100;
+  transition: all 0.3s ease;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #f1f5f9; /* Softer white */
+  text-decoration: none;
+  letter-spacing: 1px;
+  transition: color 0.3s;
+}
+
+.logo:hover {
+  color: #facc15; /* Bright gold accent */
+}
+
+.nav-links a {
+  margin: 0 15px;
+  color: #e0e7ff; /* Light blue text */
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  position: relative;
+  transition: color 0.3s;
+}
+
+.nav-links a::after {
+  content: '';
+  display: block;
+  height: 3px;
+  width: 0;
+  background: #facc15; /* Gold underline */
+  transition: width 0.3s;
+  border-radius: 2px;
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+}
+
+.nav-links a:hover {
+  color: #facc15;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+.nav-auth {
+  display: flex;
+  align-items: right;
+  gap: 12px;
+}
+
+.user {
+  font-weight: 600;
+  background: rgba(255,255,255,0.1); /* Slightly transparent */
+  padding: 6px 12px;
+  border-radius: 8px;
+  color: #f1f5f9;
+}
+
+.btn {
+  padding: 8px 16px;
+  border-radius: 20px;
+  border: none;
+  background: #7a94e7; /* Bright gold button */
+  color: #1f2937; /* Dark text */
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background: #f5f7f5; /* Darker gold on hover */
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.18);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    padding: 20px;
+    border-radius: 0;
+  }
+  .nav-links {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+  }
+  .nav-auth {
+    width: 100%;
+    justify-content: center;
+  }
+}
